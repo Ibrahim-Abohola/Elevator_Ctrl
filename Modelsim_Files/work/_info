@@ -1,0 +1,438 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+Eelevator
+Z0 w1761765520
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 37
+Z4 dD:/CMP/2nd Year/Computer Architecture/Assignments Solutions/Elevator_2
+Z5 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl.vhd
+Z6 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl.vhd
+l0
+L5 1
+VzH8BUabj>:@nSoF5RcWY13
+!s100 ]?A;a2;zdP8Q]>0NVR:g=2
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1761765660
+!i10b 1
+Z9 !s108 1761765660.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl.vhd|
+Z11 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Artl
+Z14 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z15 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z16 DEx4 work 3 ssd 0 22 :5R0Bi=UbEai3BzeT7^kN1
+Z17 DEx4 work 10 req_solver 0 22 EX?cfj4zJ^mMKXc[ko9jT3
+Z18 DEx4 work 3 fsm 0 22 4DEnJRi32@V31H<5Halzm0
+Z19 DEx4 work 5 timer 0 22 9`87oPMRXZQ0MaFlS0]bO2
+R1
+R2
+R3
+Z20 DEx4 work 8 elevator 0 22 zH8BUabj>:@nSoF5RcWY13
+!i122 37
+l36
+Z21 L21 88
+VFdgYAnB:?>hFTe0CcY^dd0
+!s100 __BkP_bnEZU8X=^NeUJg^0
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Eelevator_ctrl
+Z22 w1761766109
+R1
+R2
+R3
+!i122 42
+R4
+R5
+R6
+l0
+L5 1
+VliTCSO;@@>4f_NIRn1?]]0
+!s100 7P=^TZ5CYj@2LMaT[S@;m2
+R7
+32
+Z23 !s110 1761766113
+!i10b 1
+Z24 !s108 1761766113.000000
+R10
+R11
+!i113 1
+R12
+R13
+Artl
+R14
+R15
+R16
+R17
+R18
+R19
+R1
+R2
+R3
+Z25 DEx4 work 13 elevator_ctrl 0 22 liTCSO;@@>4f_NIRn1?]]0
+!i122 42
+l36
+R21
+V64f=EaXe=G^]8gJjOUFiA0
+!s100 FoW19cGK7@QZ;Z>H1QPMz1
+R7
+32
+R23
+!i10b 1
+R24
+R10
+R11
+!i113 1
+R12
+R13
+Eelevator_ctrl_tb
+Z26 w1761766141
+R1
+R2
+R3
+!i122 45
+R4
+Z27 8D:/CMP/2nd Year/Computer Architecture/Assignments Solutions/Elevator_2/elevator_ctrl_tb.vhd
+Z28 FD:/CMP/2nd Year/Computer Architecture/Assignments Solutions/Elevator_2/elevator_ctrl_tb.vhd
+l0
+L5 1
+VjDSGFcmnXe>7@haSBD5o@2
+!s100 S^;=UOOA7FT5L`Om964Zn3
+R7
+32
+Z29 !s110 1761769567
+!i10b 1
+Z30 !s108 1761769567.000000
+Z31 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:/CMP/2nd Year/Computer Architecture/Assignments Solutions/Elevator_2/elevator_ctrl_tb.vhd|
+Z32 !s107 D:/CMP/2nd Year/Computer Architecture/Assignments Solutions/Elevator_2/elevator_ctrl_tb.vhd|
+!i113 1
+R12
+R13
+Aelevator_ctrl_tb_arch
+R25
+R1
+R2
+R3
+DEx4 work 16 elevator_ctrl_tb 0 22 jDSGFcmnXe>7@haSBD5o@2
+!i122 45
+l18
+Z33 L8 126
+V]K9EaKhVMTfAaK^S;hmhI3
+!s100 JQ<:<ON_B2H]GFW53G_jC3
+R7
+32
+R29
+!i10b 1
+R30
+R31
+R32
+!i113 1
+R12
+R13
+Efsm
+Z34 w1761764912
+R1
+R2
+R3
+!i122 32
+R4
+Z35 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\fsm.vhd
+Z36 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\fsm.vhd
+l0
+L5 1
+V4DEnJRi32@V31H<5Halzm0
+!s100 <Jg7AeRiR[hUPe_C8N=K@0
+R7
+32
+Z37 !s110 1761764966
+!i10b 1
+Z38 !s108 1761764966.000000
+Z39 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\fsm.vhd|
+Z40 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\fsm.vhd|
+!i113 1
+R12
+R13
+Afsm_arch
+R1
+R2
+R3
+R18
+!i122 32
+l33
+L21 119
+V<Fb>o]AoMe9<HY1A7[fGI1
+!s100 fg9E22<b42F7RV^;L[KOd3
+R7
+32
+R37
+!i10b 1
+R38
+R39
+R40
+!i113 1
+R12
+R13
+Ereq_solver
+Z41 w1761764894
+R1
+R2
+R3
+!i122 31
+R4
+Z42 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\req_solver.vhd
+Z43 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\req_solver.vhd
+l0
+L5 1
+VEX?cfj4zJ^mMKXc[ko9jT3
+!s100 ONld^6<^:UD[kD:F0VdnU3
+R7
+32
+Z44 !s110 1761764963
+!i10b 1
+Z45 !s108 1761764963.000000
+Z46 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\req_solver.vhd|
+Z47 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\req_solver.vhd|
+!i113 1
+R12
+R13
+Areq_solver_arch
+R1
+R2
+R3
+R17
+!i122 31
+l26
+L20 120
+VZ?>XNXzgDA`U<j^CUz<S42
+!s100 @9RCd5P_UB[=XUATR:0[R1
+R7
+32
+R44
+!i10b 1
+R45
+R46
+R47
+!i113 1
+R12
+R13
+Essd
+Z48 w1761766055
+R14
+R15
+R2
+R3
+!i122 41
+R4
+Z49 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\sevenseg.vhd
+Z50 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\sevenseg.vhd
+l0
+L7 1
+V:5R0Bi=UbEai3BzeT7^kN1
+!s100 HVWz4X7cQ[O3XITEgCYTS1
+R7
+32
+Z51 !s110 1761766058
+!i10b 1
+Z52 !s108 1761766058.000000
+Z53 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\sevenseg.vhd|
+Z54 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\sevenseg.vhd|
+!i113 1
+R12
+R13
+Assd_arch
+R14
+R15
+R2
+R3
+R16
+!i122 41
+l15
+Z55 L14 19
+V>A=@TST5zdm_6^C2[]4Hb1
+!s100 o8U:G<z6Cl5AbcI:j88;l2
+R7
+32
+R51
+!i10b 1
+R52
+R53
+R54
+!i113 1
+R12
+R13
+Abehavioral
+R14
+R15
+R2
+R3
+R16
+!i122 29
+l15
+R55
+VlKzfPf9jYLP5c6I4]0LD80
+!s100 0lVKe3D5i_D`Ll6D8gmRF2
+R7
+32
+!s110 1761764958
+!i10b 1
+!s108 1761764958.000000
+R53
+R54
+!i113 1
+R12
+R13
+w1761764755
+Etb_elevator
+Z56 w1761765656
+R1
+R2
+R3
+!i122 38
+R4
+Z57 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl_tb.vhd
+Z58 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl_tb.vhd
+l0
+L5 1
+V4PGU[>3a2H0G9kLzU408J2
+!s100 lz>W_UjHHYzkRP__S:2]S3
+R7
+32
+Z59 !s110 1761765671
+!i10b 1
+Z60 !s108 1761765671.000000
+Z61 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl_tb.vhd|
+Z62 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_ctrl_tb.vhd|
+!i113 1
+R12
+R13
+Asim
+R20
+R1
+R2
+R3
+Z63 DEx4 work 11 tb_elevator 0 22 4PGU[>3a2H0G9kLzU408J2
+!i122 38
+l18
+R33
+V5CfedF;k?Nze1lR`Vj9iJ1
+!s100 YZ;TV?0kQlaEKkW@QOG_O0
+R7
+32
+R59
+!i10b 1
+R60
+R61
+R62
+!i113 1
+R12
+R13
+Atb_elevator_arch
+R20
+R1
+R2
+R3
+R63
+!i122 27
+l19
+L8 127
+Vn=m@[lEnePAf3`0PF^S0O0
+!s100 n8G5XGn65McF?W>]CJdjj1
+R7
+32
+!s110 1761764218
+!i10b 1
+!s108 1761764218.000000
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_tb.vhd|
+!s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_tb.vhd|
+!i113 1
+R12
+R13
+FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_tb.vhd
+w1761764212
+8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\elevator_tb.vhd
+Etimer
+Z64 w1761769805
+R1
+R2
+R3
+!i122 46
+R4
+Z65 8D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\timer.vhd
+Z66 FD:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\timer.vhd
+l0
+L5 1
+V9`87oPMRXZQ0MaFlS0]bO2
+!s100 44f];nf24;WPL<^Gjn5m`3
+R7
+32
+Z67 !s110 1761769810
+!i10b 1
+Z68 !s108 1761769810.000000
+Z69 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\timer.vhd|
+Z70 !s107 D:\CMP\2nd Year\Computer Architecture\Assignments Solutions\Elevator_2\timer.vhd|
+!i113 1
+R12
+R13
+Atimer_arch
+R1
+R2
+R3
+R19
+!i122 46
+l17
+Z71 L13 25
+V;BoC>nfA5GnMoaamX`;OL3
+!s100 OCV:YaVYEciTZ=:Y3WN0b0
+R7
+32
+R67
+!i10b 1
+R68
+R69
+R70
+!i113 1
+R12
+R13
+Abehavioral
+R1
+R2
+R3
+R19
+!i122 35
+l17
+R71
+V[oVF;BHFgA2ZMYeJ7^Ni11
+!s100 kj^URSkoL9`FCha0SG_QT3
+R7
+32
+!s110 1761765334
+!i10b 1
+!s108 1761765334.000000
+R69
+R70
+!i113 1
+R12
+R13
+w1761765329

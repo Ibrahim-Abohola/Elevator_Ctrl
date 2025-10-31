@@ -1,0 +1,7 @@
+
+State Machine - |elevator|FSM:fsm|state_reg
+Name state_reg.DOOR_OPEN state_reg.DOWN state_reg.UP state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 
+state_reg.UP 0 0 1 1 
+state_reg.DOWN 0 1 0 1 
+state_reg.DOOR_OPEN 1 0 0 1 

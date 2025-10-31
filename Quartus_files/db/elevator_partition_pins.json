@@ -1,0 +1,77 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "moving_up_led",
+					"strict" : false
+				},
+				{
+					"name" : "moving_down_led",
+					"strict" : false
+				},
+				{
+					"name" : "door_open_led",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seven_seg_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "CLK",
+					"strict" : false
+				},
+				{
+					"name" : "RST",
+					"strict" : false
+				},
+				{
+					"name" : "REQUEST[0]",
+					"strict" : false
+				},
+				{
+					"name" : "REQUEST[3]",
+					"strict" : false
+				},
+				{
+					"name" : "REQUEST[1]",
+					"strict" : false
+				},
+				{
+					"name" : "REQUEST[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Enable",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
